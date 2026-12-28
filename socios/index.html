@@ -21,7 +21,9 @@ svg.i{width:1.35em;height:1.35em;fill:currentColor;flex:none;display:block}
 .btn.bl{background:#fff;color:var(--rojo)}.btn.bl:hover{background:#FFE9E7}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-body{background:#fff;padding-bottom:112px}
+html,body{background:var(--noche)}main{background:#fff;padding-bottom:112px}
+/* iPhone y iPad: el sistema difumina el borde de arriba; se baja el texto para que no quede debajo */
+@supports(-webkit-touch-callout:none){.demo{padding-top:32px!important}}
 .w{width:min(1120px,100% - 40px);margin-inline:auto}.vista[hidden]{display:none}
 .sec{padding:52px 0 0}.sec>h2,.cabz h2{font-size:38px;margin-bottom:20px}
 .cabz{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.cabz a{color:var(--rojo);font-weight:700;text-underline-offset:4px}
@@ -31,7 +33,7 @@ body{background:#fff;padding-bottom:112px}
 .tapa::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(33,2,4,.94) 0,rgba(33,2,4,.45) 48%,rgba(33,2,4,.25))}
 .tapa .w{padding:96px 0 28px}.tapa h1{font-size:clamp(56px,15vw,104px)}.tapa p{font-size:18px;max-width:34em;margin-top:8px}
 .demo{position:relative;z-index:3;background:var(--noche);color:#F3DEDD;font-size:13px;text-align:center;padding:7px 12px}
-@media(min-width:900px){body{padding-bottom:70px}.sec>h2,.cabz h2{font-size:50px}.tapa{min-height:380px}}
+@media(min-width:900px){main{padding-bottom:70px}.sec>h2,.cabz h2{font-size:50px}.tapa{min-height:380px}}
 </style></head><body>
 <div class="demo">Demo para el club, con datos de ejemplo</div>
 <nav class="nav" id="nav" aria-label="Secciones">
